@@ -1,0 +1,8 @@
+# A workspace of two projects, built and deployed as one workflow.
+v: 1
+
+workflow: config-numbers
+
+projects:
+  - path: py-config
+  - path: node-config
